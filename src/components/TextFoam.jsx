@@ -56,22 +56,22 @@ const handleExtraSpaces = () => {
             rows="8"
           ></textarea>
         </div>
+<button className="btn btn-primary mx-1 my-2" onClick={handleUpClick}>
+  Convert to Uppercase
+</button>
 
-        <button className="btn btn-primary mx-1" onClick={handleUpClick}>
-          Convert to Uppercase
-        </button>
+<button className="btn btn-primary mx-1 my-2" onClick={handleloClick}>
+  Convert to Lowercase
+</button>
 
-        <button className="btn btn-primary mx-1" onClick={handleloClick}>
-          Convert to Lowercase
-        </button>
+<button className="btn btn-primary mx-1 my-2" onClick={handleclearClick}>
+  Clear
+</button>
 
-        <button className="btn btn-primary mx-1" onClick={handleclearClick}>
-          Clear
-        </button>
+<button className="btn btn-primary mx-1 my-2" onClick={handleExtraSpaces}>
+  Remove extra spaces
+</button>
 
-         <button className="btn btn-primary mx-1" onClick={handleExtraSpaces}>
-          Remove extra spaces
-        </button>
       </div>
 
       <div className="container" style={{
