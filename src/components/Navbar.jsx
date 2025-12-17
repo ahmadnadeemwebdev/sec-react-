@@ -4,15 +4,8 @@ export default function Navbar(props) {
   return (
     <nav className={`navbar navbar-expand-lg navbar-${props.mode} bg-${props.mode}`}>
       <div className="container-fluid">
-
         <a className="navbar-brand" href="#">{props.title}</a>
-
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarSupportedContent"
-        >
+        <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
           <span className="navbar-toggler-icon"></span>
         </button>
 
@@ -31,19 +24,20 @@ export default function Navbar(props) {
             <button className="btn btn-outline-primary" type="submit">Search</button>
           </form>
 
+          {/* Dark/Light mode toggle */}
           <div className={`form-check form-switch ms-3 text-${props.mode === 'light' ? 'dark' : 'light'}`}>
             <input
               className="form-check-input"
-              onClick={props.toggleMode}
               type="checkbox"
               role="switch"
               id="switchCheckDefault"
+              onChange={props.toggleMode}
+              checked={props.mode === 'dark'}
             />
             <label className="form-check-label" htmlFor="switchCheckDefault">
-              Enable {props.mode === 'Dark' ? 'light' : 'Dark'} Mode
+              {props.mode === 'dark' ? 'Enable Dark Mode' : 'Enable Light Mode'}
             </label>
           </div>
-
         </div>
       </div>
     </nav>
